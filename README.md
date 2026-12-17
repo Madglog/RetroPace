@@ -33,7 +33,7 @@ Three passive parts, made of retroreflective sheeting and paint. Nothing needs p
 |---|---|---|
 | **Safe-speed truck rear marker** (600 × 400 mm) | On the back of trucks, beside the tape they must already carry | Plain from far off; "UNDER 70" appears at 50 m and "UNDER 35" at 25 m: the speed that leaves 2.5 s to react at that gap |
 | **Speed-zone edge lines** | Along the road | The zone: one solid line on the open road, ticks every 3 m in a caution zone, a double line with ticks through a village. The busier the edge line, the slower you drive |
-| **Zone and crossing markers** | On posts where a zone begins and at crossings | The number, shown from the stopping sight distance for it (IRC:73): "UNDER 50" from 60 m |
+| **Zone and crossing markers** | On posts where a zone begins and at crossings | The number, shown from no later than the stopping sight distance for it (IRC:73): "UNDER 50" by 60 m |
 
 **Who uses it:** every driver at night, with ordinary headlights. **Who deploys it:** fleet owners and transport
 departments (markers), NHAI and state PWDs (edge lines and posts).
@@ -159,7 +159,9 @@ On macOS the headless browser needs `--use-angle=metal` for WebGL, which `tools/
   truck on a level, straight road.
 - **Consistency:** the film shows "UNDER 70" at t = 5.817 s, when the gap is 51.4 m, and "UNDER 35" at t = 10.592 s,
   at 26.5 m: the frame the geometry gives.
-- **Posts:** "UNDER 60", "UNDER 40" and "UNDER 50" appear at 80 m, 45 m and 60 m, their stopping sight distances.
+- **Posts:** designed to show "UNDER 60", "UNDER 40" and "UNDER 50" from their stopping sight distances, 80 m, 45 m
+  and 60 m (IRC:73). In the simulator's 3D geometry they show from 89.1 m, 53.8 m and 69.0 m: earlier than designed,
+  which leaves the driver more room to stop, not less.
 - **Performance:** on an Apple M3 Pro (integrated GPU), headless Chrome, the live page draws about 120 frames a
   second at 1600 × 900 and about 66 at 1920 × 1080 on a 2× display (3840 × 2160 pixels). It steps down through three
   quality tiers on slower machines.
