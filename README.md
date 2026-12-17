@@ -183,11 +183,11 @@ On macOS the headless browser needs `--use-angle=metal` for WebGL, which `tools/
 
 Source code: <https://github.com/Madglog/RetroPace>
 
-| | Google Drive | In this repository |
-|---|---|---|
-| Demo video (96.5 s) | *add the Drive link here* | `docs/RetroPace_Demo.mp4` |
-| Pitch deck (10 slides) | *add the Drive link here* | `docs/RetroPace_Pitch_Deck.pdf` |
-| Idea submission | *add the Drive link here* | `docs/RetroPace_Idea_Submission.pdf` |
+| | Where |
+|---|---|
+| Demo video (96.5 s, 1080p) | [Google Drive](https://drive.google.com/file/d/1tnr_Dp_1iZ0k5nspuTK7RviBsU-IOhKC/view?usp=sharing); a lighter copy is in `docs/RetroPace_Demo.mp4` |
+| Pitch deck (10 slides) | `docs/RetroPace_Pitch_Deck.pdf` |
+| Idea submission | `docs/RetroPace_Idea_Submission.pdf` |
 
 ## 8. Team
 
